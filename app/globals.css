@@ -139,7 +139,7 @@ button:focus-visible, a:focus-visible, input:focus-visible, select:focus-visible
 .live-dot { width: 6px; height: 6px; border-radius: 50%; background: var(--primary); box-shadow: 0 0 0 3px #ebe8fb; }
 .welcome-row h1 { margin: 0; color: #292840; font-size: clamp(24px, 2.5vw, 33px); font-weight: 650; letter-spacing: -1.35px; line-height: 1.2; }
 .welcome-row h1 > span:first-child { color: #7668d3; }
-.greeting-sparkle { display: inline-block; margin-left: 9px; color: #9d91e5; font-size: 18px; vertical-align: 5px; }
+.greeting-sparkle { display: inline-block; margin-left: 7px; color: #9d91e5; vertical-align: 4px; }
 .welcome-row p { margin: 7px 0 0; color: #89889b; font-size: 12px; }
 .welcome-actions { display: flex; align-items: center; gap: 12px; padding-bottom: 1px; }
 .date-chip { display: flex; align-items: center; gap: 8px; padding: 9px 11px; border: 1px solid var(--border); border-radius: 9px; background: #fff; color: #77768c; font-size: 10px; white-space: nowrap; }

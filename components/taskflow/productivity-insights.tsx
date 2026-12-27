@@ -42,7 +42,7 @@ export function ProductivityInsights({ tasks, activity, completionRate }: { task
         <div className="panel-heading compact-heading"><div><span className="eyebrow">LAST 7 DAYS</span><h2>Weekly activity</h2></div><button aria-label="Weekly chart details" className="icon-button chart-more" title="Completed tasks this week" type="button"><ArrowUpRight size={16} /></button></div>
         <div className="chart-summary"><strong>{weekCount}</strong><span>tasks completed this week</span><span className="chart-trend"><Activity aria-hidden="true" size={13} /> Your week</span></div>
         <ChartContainer config={chartConfig} className="weekly-chart">
-          <BarChart accessibilityLayer data={chartData} margin={{ top: 10, right: 2, left: -24, bottom: 0 }}>
+          <BarChart accessibilityLayer data={chartData} margin={{ top: 10, right: 2, left: 0, bottom: 0 }}>
             <CartesianGrid vertical={false} stroke="var(--chart-grid)" strokeDasharray="3 4" />
             <XAxis axisLine={false} dataKey="day" tickLine={false} tickMargin={9} tick={{ fill: "var(--muted-foreground)", fontSize: 11 }} />
             <ChartTooltip content={<ChartTooltipContent />} cursor={{ fill: "var(--chart-hover)" }} />
